@@ -1,0 +1,43 @@
+﻿iata,name,straight_km,road_km,duration_min,status,cache_status
+NHT,RAF Northolt,9.6,14.7,20.6,route_found,network
+HYC,Wycombe Air Park,28.7,36.4,32.3,route_found,network
+FAB,Farnborough Airport,30.9,42.7,38.5,route_found,network
+BBS,Blackbushe Airport,31.5,44.2,35.3,route_found,network
+LCY,London City Airport,35.9,61.3,69.0,route_found,network
+BQH,London Biggin Hill Airport,37.5,78.8,69.0,route_found,network
+LGW,London Gatwick Airport,40.6,73.6,53.7,route_found,network
+ODH,RAF Odiham,42.6,58.7,43.6,route_found,network
+LTN,London Luton Airport,45.4,62.7,52.1,route_found,network
+BEX,RAF Benson,46.8,54.8,50.5,route_found,network
+STN,London Stansted Airport,66.5,108.9,91.2,route_found,network
+RCS,Rochester Airport,68.1,107.5,76.1,route_found,network
+QUG,Goodwood Aerodrome,71.1,97.2,80.2,route_found,network
+ESH,Brighton City Airport,71.5,115.4,79.8,route_found,network
+OXF,London Oxford Airport,72.0,82.7,65.5,route_found,network
+SEN,London Southend Airport,80.6,123.0,93.5,route_found,network
+BZZ,RAF Brize Norton,83.6,101.6,86.8,route_found,network
+SOU,Southampton Airport,85.2,105.5,74.8,route_found,network
+CBG,Cambridge City Airport,92.6,115.3,92.5,route_found,network
+UPV,Upavon Aerodrome,94.0,116.9,86.4,route_found,network
+FFD,RAF Fairford,94.9,123.7,85.9,route_found,network
+ORM,Sywell Aerodrome,95.6,123.4,91.3,route_found,network
+BBP,Bembridge Airport,99.1,174.2,171.6,route_found,network
+QUY,RAF Wyton,101.5,144.3,110.1,route_found,network
+GBA,Cotswold Airport,112.5,139.3,101.0,route_found,network
+LYX,Lydd London Ashford Airport,113.0,162.0,116.8,route_found,network
+MHZ,RAF Mildenhall,118.5,150.8,110.3,route_found,network
+BOH,Bournemouth Airport,123.1,146.7,104.0,route_found,network
+LKZ,RAF Lakenheath,125.7,158.7,118.6,route_found,network
+GLO,Gloucestershire Airport,126.8,160.4,116.9,route_found,network
+BEQ,RAF Honington,128.6,173.8,143.9,route_found,network
+BHX,Birmingham Airport,140.5,170.3,120.9,route_found,network
+KNF,RAF Marham,148.1,184.2,145.6,route_found,network
+BRS,Bristol Airport,156.8,182.6,137.1,route_found,network
+YEO,RNAS Yeovilton,160.1,183.9,134.6,route_found,network
+EMA,East Midlands Airport,162.4,189.8,131.2,route_found,network
+NQT,Nottingham City Airport,166.6,204.4,143.5,route_found,network
+CQF,Calais Marck Airport,177.4,229.6,167.7,route_found,network
+NWI,Norwich Airport,179.3,217.4,163.7,route_found,network
+LTQ,Le Touquet-Côte d'Opale Airport,180.1,273.4,193.4,route_found,network
+QCY,RAF Coningsby,181.5,230.7,181.1,route_found,network
+WTN,RAF Waddington,188.6,252.8,180.6,route_found,network

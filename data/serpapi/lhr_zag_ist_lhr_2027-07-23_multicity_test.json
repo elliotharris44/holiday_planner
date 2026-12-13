@@ -1,0 +1,680 @@
+{
+  "search_metadata": {
+    "id": "6b1e9c4e614ebaf9c4013f44",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/6FW-MxSVQw4uIKPqyVIzYzc5zg0a6nmnaqDe3JJ5waQ/6b1e9c4e614ebaf9c4013f44.json",
+    "markdown_endpoint": "https://serpapi.com/searches/6FW-MxSVQw4uIKPqyVIzYzc5zg0a6nmnaqDe3JJ5waQ/6b1e9c4e614ebaf9c4013f44.md",
+    "created_at": "2026-12-13 13:23:26 UTC",
+    "processed_at": "2026-12-13 13:23:26 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhogEgoyMDI3LTA3LTIzKAFqBwgBEgNMSFJyBwgBEgNaQUcaIBIKMjAyNy0wNy0yNigBagcIARIDWkFHcgcIARIDSVNUGiASCjIwMjctMDctMzAoAWoHCAESA0lTVHIHCAESA0xIUkABQAFAAUABQAFIAXABmAED&tfu=EgIIAQ",
+    "raw_html_file": "https://serpapi.com/searches/6FW-MxSVQw4uIKPqyVIzYzc5zg0a6nmnaqDe3JJ5waQ/6b1e9c4e614ebaf9c4013f44.html",
+    "prettify_html_file": "https://serpapi.com/searches/6FW-MxSVQw4uIKPqyVIzYzc5zg0a6nmnaqDe3JJ5waQ/6b1e9c4e614ebaf9c4013f44.prettify",
+    "total_time_taken": 12.23
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "en",
+    "gl": "uk",
+    "type": "3",
+    "travel_class": 1,
+    "adults": 5,
+    "stops": 2,
+    "currency": "GBP",
+    "multi_city_json": "[{\"departure_id\":\"LHR\",\"arrival_id\":\"ZAG\",\"date\":\"2027-07-23\"},{\"departure_id\":\"ZAG\",\"arrival_id\":\"IST\",\"date\":\"2027-07-26\"},{\"departure_id\":\"IST\",\"arrival_id\":\"LHR\",\"date\":\"2027-07-30\"}]"
+  },
+  "best_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2027-07-23 10:20"
+          },
+          "arrival_airport": {
+            "name": "Warsaw Chopin Airport",
+            "id": "WAW",
+            "time": "2027-07-23 13:50"
+          },
+          "duration": 150,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "LOT",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+          "travel_class": "Business Class",
+          "flight_number": "LO 282",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 985 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Warsaw Chopin Airport",
+            "id": "WAW",
+            "time": "2027-07-23 15:40"
+          },
+          "arrival_airport": {
+            "name": "Franjo Tuđman International Airport Zagreb",
+            "id": "ZAG",
+            "time": "2027-07-23 17:20"
+          },
+          "duration": 100,
+          "airplane": "Embraer 195",
+          "airline": "LOT",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+          "travel_class": "Business Class",
+          "flight_number": "LO 613",
+          "legroom": "34 in",
+          "extensions": [
+            "Average legroom (34 in)",
+            "In-seat power outlet",
+            "Carbon emissions estimate: 886 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 110,
+          "name": "Warsaw Chopin Airport",
+          "id": "WAW"
+        }
+      ],
+      "total_duration": 360,
+      "carbon_emissions": {
+        "this_flight": 1872000,
+        "typical_for_this_route": 780000,
+        "difference_percent": 140
+      },
+      "price": 4716,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+      "departure_token": "WyJDalJJVWkxUlEybDVWRkJtTFhkQlIxSkhWRUZDUnkwdExTMHRMUzE1YVdGck55MXVNa0ZCUVVGQlIzTmxia1pCUkdSS1VXMUJFZ3RNVHpJNE1ueE1Uell4TXhvTENKZmtIQkFDR2dOSFFsQTRISEMrblNVPSIsW1siTEhSIiwiMjAyNy0wNy0yMyIsIldBVyIsbnVsbCwiTE8iLCIyODIiXSxbIldBVyIsIjIwMjctMDctMjMiLCJaQUciLG51bGwsIkxPIiwiNjEzIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2027-07-23 07:25"
+          },
+          "arrival_airport": {
+            "name": "Munich International Airport",
+            "id": "MUC",
+            "time": "2027-07-23 10:20"
+          },
+          "duration": 115,
+          "airplane": "Airbus A320neo",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Business Class",
+          "flight_number": "LH 2485",
+          "legroom": "32 in",
+          "extensions": [
+            "Average legroom (32 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 660 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Munich International Airport",
+            "id": "MUC",
+            "time": "2027-07-23 11:25"
+          },
+          "arrival_airport": {
+            "name": "Franjo Tuđman International Airport Zagreb",
+            "id": "ZAG",
+            "time": "2027-07-23 12:30"
+          },
+          "duration": 65,
+          "airplane": "Airbus A320",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Business Class",
+          "flight_number": "LH 1726",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "Wi-Fi for a fee",
+            "Carbon emissions estimate: 467 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 65,
+          "name": "Munich International Airport",
+          "id": "MUC"
+        }
+      ],
+      "total_duration": 245,
+      "carbon_emissions": {
+        "this_flight": 1128000,
+        "typical_for_this_route": 780000,
+        "difference_percent": 45
+      },
+      "price": 7055,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+      "departure_token": "WyJDalJJVWkxUlEybDVWRkJtTFhkQlIxSkhWRUZDUnkwdExTMHRMUzE1YVdGck55MXVNa0ZCUVVGQlIzTmxia1pCUkdSS1VXMUJFZzFNU0RJME9EVjhURWd4TnpJMkdnc0l3NGNyRUFJYUEwZENVRGdjY0pUWk53PT0iLFtbIkxIUiIsIjIwMjctMDctMjMiLCJNVUMiLG51bGwsIkxIIiwiMjQ4NSJdLFsiTVVDIiwiMjAyNy0wNy0yMyIsIlpBRyIsbnVsbCwiTEgiLCIxNzI2Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2027-07-23 16:25"
+          },
+          "arrival_airport": {
+            "name": "Munich International Airport",
+            "id": "MUC",
+            "time": "2027-07-23 19:20"
+          },
+          "duration": 115,
+          "airplane": "Airbus A320neo",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Business Class",
+          "flight_number": "LH 2477",
+          "legroom": "32 in",
+          "extensions": [
+            "Average legroom (32 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 660 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Munich International Airport",
+            "id": "MUC",
+            "time": "2027-07-23 20:30"
+          },
+          "arrival_airport": {
+            "name": "Franjo Tuđman International Airport Zagreb",
+            "id": "ZAG",
+            "time": "2027-07-23 21:35"
+          },
+          "duration": 65,
+          "airplane": "Airbus A320neo",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Business Class",
+          "flight_number": "LH 1730",
+          "legroom": "32 in",
+          "extensions": [
+            "Average legroom (32 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 411 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 70,
+          "name": "Munich International Airport",
+          "id": "MUC"
+        }
+      ],
+      "total_duration": 250,
+      "carbon_emissions": {
+        "this_flight": 1072000,
+        "typical_for_this_route": 780000,
+        "difference_percent": 37
+      },
+      "price": 7055,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+      "departure_token": "WyJDalJJVWkxUlEybDVWRkJtTFhkQlIxSkhWRUZDUnkwdExTMHRMUzE1YVdGck55MXVNa0ZCUVVGQlIzTmxia1pCUkdSS1VXMUJFZzFNU0RJME56ZDhURWd4TnpNd0dnc0l3NGNyRUFJYUEwZENVRGdjY0pUWk53PT0iLFtbIkxIUiIsIjIwMjctMDctMjMiLCJNVUMiLG51bGwsIkxIIiwiMjQ3NyJdLFsiTVVDIiwiMjAyNy0wNy0yMyIsIlpBRyIsbnVsbCwiTEgiLCIxNzMwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2027-07-23 09:30"
+          },
+          "arrival_airport": {
+            "name": "Frankfurt Airport",
+            "id": "FRA",
+            "time": "2027-07-23 12:05"
+          },
+          "duration": 95,
+          "airplane": "Airbus A319",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Economy",
+          "flight_number": "LH 901",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "Wi-Fi for a fee",
+            "Carbon emissions estimate: 478 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Frankfurt Airport",
+            "id": "FRA",
+            "time": "2027-07-23 13:20"
+          },
+          "arrival_airport": {
+            "name": "Franjo Tuđman International Airport Zagreb",
+            "id": "ZAG",
+            "time": "2027-07-23 14:45"
+          },
+          "duration": 85,
+          "airplane": "Airbus A319",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Economy",
+          "flight_number": "LH 1404",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "Wi-Fi for a fee",
+            "Carbon emissions estimate: 512 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 75,
+          "name": "Frankfurt Airport",
+          "id": "FRA"
+        }
+      ],
+      "total_duration": 255,
+      "carbon_emissions": {
+        "this_flight": 990000,
+        "typical_for_this_route": 780000,
+        "difference_percent": 27
+      },
+      "price": 7232,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+      "departure_token": "WyJDalJJVWkxUlEybDVWRkJtTFhkQlIxSkhWRUZDUnkwdExTMHRMUzE1YVdGck55MXVNa0ZCUVVGQlIzTmxia1pCUkdSS1VXMUJFZ3hNU0Rrd01YeE1TREUwTURRYUN3aUFraXdRQWhvRFIwSlFPQnh3bzR3NSIsW1siTEhSIiwiMjAyNy0wNy0yMyIsIkZSQSIsbnVsbCwiTEgiLCI5MDEiXSxbIkZSQSIsIjIwMjctMDctMjMiLCJaQUciLG51bGwsIkxIIiwiMTQwNCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2027-07-23 18:30"
+          },
+          "arrival_airport": {
+            "name": "Frankfurt Airport",
+            "id": "FRA",
+            "time": "2027-07-23 21:05"
+          },
+          "duration": 95,
+          "airplane": "Airbus A320neo",
+          "airline": "Lufthansa City Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/VL.png",
+          "travel_class": "Economy",
+          "flight_number": "VL 917",
+          "ticket_also_sold_by": [
+            "Lufthansa"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 367 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Frankfurt Airport",
+            "id": "FRA",
+            "time": "2027-07-23 22:15"
+          },
+          "arrival_airport": {
+            "name": "Franjo Tuđman International Airport Zagreb",
+            "id": "ZAG",
+            "time": "2027-07-23 23:40"
+          },
+          "duration": 85,
+          "airplane": "Airbus A320neo",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Economy",
+          "flight_number": "LH 1406",
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 378 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 70,
+          "name": "Frankfurt Airport",
+          "id": "FRA"
+        }
+      ],
+      "total_duration": 250,
+      "carbon_emissions": {
+        "this_flight": 746000,
+        "typical_for_this_route": 780000,
+        "difference_percent": -4
+      },
+      "price": 7232,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJVWkxUlEybDVWRkJtTFhkQlIxSkhWRUZDUnkwdExTMHRMUzE1YVdGck55MXVNa0ZCUVVGQlIzTmxia1pCUkdSS1VXMUJFZ3hXVERreE4zeE1TREUwTURZYUN3aUFraXdRQWhvRFIwSlFPQnh3bzR3NSIsW1siTEhSIiwiMjAyNy0wNy0yMyIsIkZSQSIsbnVsbCwiVkwiLCI5MTciXSxbIkZSQSIsIjIwMjctMDctMjMiLCJaQUciLG51bGwsIkxIIiwiMTQwNiJdXV0="
+    }
+  ],
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2027-07-23 08:30"
+          },
+          "arrival_airport": {
+            "name": "Frankfurt Airport",
+            "id": "FRA",
+            "time": "2027-07-23 11:05"
+          },
+          "duration": 95,
+          "airplane": "Airbus A320neo",
+          "airline": "Lufthansa City Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/VL.png",
+          "travel_class": "Business Class",
+          "flight_number": "VL 925",
+          "ticket_also_sold_by": [
+            "Lufthansa"
+          ],
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 551 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Frankfurt Airport",
+            "id": "FRA",
+            "time": "2027-07-23 13:20"
+          },
+          "arrival_airport": {
+            "name": "Franjo Tuđman International Airport Zagreb",
+            "id": "ZAG",
+            "time": "2027-07-23 14:45"
+          },
+          "duration": 85,
+          "airplane": "Airbus A319",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Business Class",
+          "flight_number": "LH 1404",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "Wi-Fi for a fee",
+            "Carbon emissions estimate: 768 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 135,
+          "name": "Frankfurt Airport",
+          "id": "FRA"
+        }
+      ],
+      "total_duration": 315,
+      "carbon_emissions": {
+        "this_flight": 1319000,
+        "typical_for_this_route": 780000,
+        "difference_percent": 69
+      },
+      "price": 8373,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJVWkxUlEybDVWRkJtTFhkQlIxSkhWRUZDUnkwdExTMHRMUzE1YVdGck55MXVNa0ZCUVVGQlIzTmxia1pCUkdSS1VXMUJFZ3hXVERreU5YeE1TREUwTURRYUN3aWJqVE1RQWhvRFIwSlFPQnh3aDQxQyIsW1siTEhSIiwiMjAyNy0wNy0yMyIsIkZSQSIsbnVsbCwiVkwiLCI5MjUiXSxbIkZSQSIsIjIwMjctMDctMjMiLCJaQUciLG51bGwsIkxIIiwiMTQwNCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2027-07-23 09:55"
+          },
+          "arrival_airport": {
+            "name": "Amsterdam Airport Schiphol",
+            "id": "AMS",
+            "time": "2027-07-23 12:20"
+          },
+          "duration": 85,
+          "airplane": "Embraer 195 E2",
+          "airline": "KLM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+          "travel_class": "Economy",
+          "flight_number": "KL 1004",
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 295 kg"
+          ],
+          "plane_and_crew_by": "KLM Cityhopper"
+        },
+        {
+          "departure_airport": {
+            "name": "Amsterdam Airport Schiphol",
+            "id": "AMS",
+            "time": "2027-07-23 14:35"
+          },
+          "arrival_airport": {
+            "name": "Franjo Tuđman International Airport Zagreb",
+            "id": "ZAG",
+            "time": "2027-07-23 16:25"
+          },
+          "duration": 110,
+          "airplane": "Embraer 195 E2",
+          "airline": "KLM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+          "travel_class": "Economy",
+          "flight_number": "KL 1967",
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 529 kg"
+          ],
+          "plane_and_crew_by": "KLM Cityhopper"
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 135,
+          "name": "Amsterdam Airport Schiphol",
+          "id": "AMS"
+        }
+      ],
+      "total_duration": 330,
+      "carbon_emissions": {
+        "this_flight": 825000,
+        "typical_for_this_route": 780000,
+        "difference_percent": 6
+      },
+      "price": 21820,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+      "departure_token": "WyJDalJJVWkxUlEybDVWRkJtTFhkQlIxSkhWRUZDUnkwdExTMHRMUzE1YVdGck55MXVNa0ZCUVVGQlIzTmxia1pCUkdSS1VXMUJFZzFMVERFd01EUjhTMHd4T1RZM0dnd0k4SmFGQVJBQ0dnTkhRbEE0SEhDUm9xd0IiLFtbIkxIUiIsIjIwMjctMDctMjMiLCJBTVMiLG51bGwsIktMIiwiMTAwNCJdLFsiQU1TIiwiMjAyNy0wNy0yMyIsIlpBRyIsbnVsbCwiS0wiLCIxOTY3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2027-07-23 17:10"
+          },
+          "arrival_airport": {
+            "name": "Amsterdam Airport Schiphol",
+            "id": "AMS",
+            "time": "2027-07-23 19:30"
+          },
+          "duration": 80,
+          "airplane": "Embraer 195 E2",
+          "airline": "KLM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+          "travel_class": "Economy",
+          "flight_number": "KL 1012",
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 295 kg"
+          ],
+          "plane_and_crew_by": "KLM Cityhopper"
+        },
+        {
+          "departure_airport": {
+            "name": "Amsterdam Airport Schiphol",
+            "id": "AMS",
+            "time": "2027-07-23 20:50"
+          },
+          "arrival_airport": {
+            "name": "Franjo Tuđman International Airport Zagreb",
+            "id": "ZAG",
+            "time": "2027-07-23 22:45"
+          },
+          "duration": 115,
+          "airplane": "Embraer 195 E2",
+          "airline": "KLM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+          "travel_class": "Economy",
+          "flight_number": "KL 1969",
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 529 kg"
+          ],
+          "plane_and_crew_by": "KLM Cityhopper"
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 80,
+          "name": "Amsterdam Airport Schiphol",
+          "id": "AMS"
+        }
+      ],
+      "total_duration": 275,
+      "carbon_emissions": {
+        "this_flight": 825000,
+        "typical_for_this_route": 780000,
+        "difference_percent": 6
+      },
+      "price": 21820,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+      "departure_token": "WyJDalJJVWkxUlEybDVWRkJtTFhkQlIxSkhWRUZDUnkwdExTMHRMUzE1YVdGck55MXVNa0ZCUVVGQlIzTmxia1pCUkdSS1VXMUJFZzFMVERFd01USjhTMHd4T1RZNUdnd0k4SmFGQVJBQ0dnTkhRbEE0SEhDUm9xd0IiLFtbIkxIUiIsIjIwMjctMDctMjMiLCJBTVMiLG51bGwsIktMIiwiMTAxMiJdLFsiQU1TIiwiMjAyNy0wNy0yMyIsIlpBRyIsbnVsbCwiS0wiLCIxOTY5Il1dXQ=="
+    }
+  ],
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport"
+          },
+          "city": "London",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpN9RbtOSTDqKIPxWc_D6rdSysaWVh6d-NW7yz7yFXKRwh5RN5BpNIoXEwH1XVcFdLWqn6Sm8_Y_zmeg",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYH83YXny8hR4M7k5BMFq4vUT6LNtVABQzgs2pg-hcpSZq3oMBOQK3xh591AAJv2Qx4uvFZUGqOVt4kuoCUOklISunmndJleOoSef_7QE"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "ZAG",
+            "name": "Franjo Tuđman International Airport Zagreb"
+          },
+          "city": "Zagreb",
+          "country": "Croatia",
+          "country_code": "HR",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPNSSYsqcFoX0TUUvoOL_Vygw_AmbKHoF7J51Cg85ve5RQoa2AaGJyvXeEBF6cKp351VJdhkpcb8nJEw",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq8x5k8TZG_CHePNSexN9z0EahfO-RcV-S1qN3oDbbjViWrbhqvDayV6V5AXUSEGll6euXwdgPuLMjowtHk9FXORKoIz01FH2zCMNGc1I"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "ZAG",
+            "name": "Franjo Tuđman International Airport Zagreb"
+          },
+          "city": "Zagreb",
+          "country": "Croatia",
+          "country_code": "HR",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPNSSYsqcFoX0TUUvoOL_Vygw_AmbKHoF7J51Cg85ve5RQoa2AaGJyvXeEBF6cKp351VJdhkpcb8nJEw",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq8x5k8TZG_CHePNSexN9z0EahfO-RcV-S1qN3oDbbjViWrbhqvDayV6V5AXUSEGll6euXwdgPuLMjowtHk9FXORKoIz01FH2zCMNGc1I"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "IST",
+            "name": "Istanbul Airport"
+          },
+          "city": "Istanbul",
+          "country": "Türkiye",
+          "country_code": "TR",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCxBjNwAoLrTOKowDJwZyOgqpPqpGuPY1umCd0ey6x2mma7s1rFxR63gC-wiSQxRp8LzzpwbK_vjhTOg",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiCjiMuHyH5raqgVAMRbLlsvhbz3F-vRqjoeVsLl90nMoNQwTytaomGjUfudBUtd2MtI9VLBNX1nuQ2S3W5ilNuO2DRBxUVEgdJX-XYQQ"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "IST",
+            "name": "Istanbul Airport"
+          },
+          "city": "Istanbul",
+          "country": "Türkiye",
+          "country_code": "TR",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCxBjNwAoLrTOKowDJwZyOgqpPqpGuPY1umCd0ey6x2mma7s1rFxR63gC-wiSQxRp8LzzpwbK_vjhTOg",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiCjiMuHyH5raqgVAMRbLlsvhbz3F-vRqjoeVsLl90nMoNQwTytaomGjUfudBUtd2MtI9VLBNX1nuQ2S3W5ilNuO2DRBxUVEgdJX-XYQQ"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport"
+          },
+          "city": "London",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpN9RbtOSTDqKIPxWc_D6rdSysaWVh6d-NW7yz7yFXKRwh5RN5BpNIoXEwH1XVcFdLWqn6Sm8_Y_zmeg",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYH83YXny8hR4M7k5BMFq4vUT6LNtVABQzgs2pg-hcpSZq3oMBOQK3xh591AAJv2Qx4uvFZUGqOVt4kuoCUOklISunmndJleOoSef_7QE"
+        }
+      ]
+    }
+  ]
+}

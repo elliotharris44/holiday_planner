@@ -1,0 +1,7 @@
+﻿iata,name,straight_km,road_km,duration_min,status,cache_status
+LGW,London Gatwick Airport,40.6,73.6,53.7,route_found,cache_hit
+LTN,London Luton Airport,45.4,62.7,52.1,route_found,cache_hit
+STN,London Stansted Airport,66.5,108.9,91.2,route_found,cache_hit
+BHX,Birmingham Airport,140.5,170.3,120.9,route_found,cache_hit
+BRS,Bristol Airport,156.8,182.6,137.1,route_found,cache_hit
+EMA,East Midlands Airport,162.4,189.8,131.2,route_found,cache_hit
